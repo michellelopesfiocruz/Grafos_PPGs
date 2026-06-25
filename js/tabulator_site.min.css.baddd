@@ -1,0 +1,129 @@
+/* Tema claro elegante para Tabulator */
+
+.tabulator {
+  position: relative;
+  border: 1px solid #e5e7eb;
+  background-color: #ffffff;
+  font-size: 14px;
+  text-align: left;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+/* ===== Cabeçalho ===== */
+.tabulator .tabulator-header {
+  background-color: #f9fafb;
+  border-bottom: 2px solid #d1d5db;
+  color: #111827;
+  font-weight: 600;
+}
+
+.tabulator .tabulator-header .tabulator-col {
+  background: #f9fafb;
+  border-right: 1px solid #e5e7eb;
+}
+
+.tabulator .tabulator-header .tabulator-col .tabulator-col-content {
+  padding: 8px;
+}
+
+/* ===== Linhas ===== */
+.tabulator-row {
+  background-color: #ffffff;
+  border-bottom: 1px solid #f1f5f9;
+}
+.tabulator-row:nth-child(even) {
+  background-color: #f9fafb;
+}
+.tabulator-row.tabulator-selectable:hover {
+  background-color: #f3f4f6;
+  cursor: pointer;
+}
+.tabulator-row.tabulator-selected {
+  background-color: #dbeafe;
+}
+
+/* ===== Células ===== */
+.tabulator-row .tabulator-cell {
+  padding: 6px 8px;
+  border-right: 1px solid #e5e7eb;
+  color: #111827;
+}
+.tabulator-row .tabulator-cell.tabulator-editing {
+  border: 1px solid #60a5fa;
+  background: #eff6ff;
+}
+
+/* ===== Rodapé / Paginação ===== */
+.tabulator .tabulator-footer {
+  background: #f9fafb;
+  border-top: 2px solid #d1d5db;
+  color: #374151;
+  padding: 8px 10px;
+}
+
+.tabulator .tabulator-footer .tabulator-page {
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  color: #111827;
+  border-radius: 6px;
+  margin: 0 2px;
+  padding: 3px 6px;
+}
+.tabulator .tabulator-footer .tabulator-page.active {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+}
+.tabulator .tabulator-footer .tabulator-page:not(.active):hover {
+  background: #e0e7ff;
+}
+
+/* ===== Filtros no cabeçalho ===== */
+.tabulator .tabulator-header input {
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 3px 4px;
+  color: #111827;
+}
+.tabulator .tabulator-header input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px #93c5fd;
+}
+
+/* ===== Grupos / Tabelas aninhadas ===== */
+.tabulator-row.tabulator-group {
+  background: #f1f5f9;
+  color: #1f2937;
+  border-top: 1px solid #e5e7eb;
+  border-bottom: 2px solid #e5e7eb;
+  font-weight: 600;
+}
+
+/* ===== Tooltip ===== */
+.tabulator-tooltip {
+  background: #111827;
+  color: #f9fafb;
+  border: none;
+  border-radius: 4px;
+  font-size: 12px;
+  padding: 3px 6px;
+}
+
+/* ===== Popup menus ===== */
+.tabulator-popup-container {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* ===== Realce de ordenação ===== */
+.tabulator .tabulator-header .tabulator-col.tabulator-sortable[aria-sort=ascending] .tabulator-col-content .tabulator-arrow {
+  border-bottom: 6px solid #2563eb;
+}
+.tabulator .tabulator-header .tabulator-col.tabulator-sortable[aria-sort=descending] .tabulator-col-content .tabulator-arrow {
+  border-top: 6px solid #2563eb;
+}
+
